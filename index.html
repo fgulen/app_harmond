@@ -104,34 +104,85 @@
   <nav
     class="bg-[#fafaf5]/80 dark:bg-[#1a1c19]/80 backdrop-blur-xl font-['Plus_Jakarta_Sans'] tracking-tight docked full-width top-0 sticky z-50">
     <div class="flex justify-between items-center px-8 py-4 max-w-[1440px] mx-auto w-full">
-      <div class="text-2xl font-bold tracking-tighter text-[#0c2a16] dark:text-[#fafaf5]">Harmond GmbH <span
+      <a href="index.html" class="text-2xl font-bold tracking-tighter text-[#0c2a16] dark:text-[#fafaf5] hover:opacity-80 transition-opacity">Harmond GmbH <span
           class="font-light text-primary/60 dark:text-white/60 mx-2">|</span> <span
-          class="text-lg font-medium opacity-80">Ambalaj Çözümleri</span></div>
+          class="text-lg font-medium opacity-80">Ambalaj Çözümleri</span></a>
       <div class="hidden md:flex items-center space-x-8">
         <a class="text-[#0c2a16] dark:text-[#c8ebcc] font-semibold border-b-2 border-[#0c2a16] dark:border-[#c8ebcc] pb-1 hover:text-[#0c2a16] dark:hover:text-[#fafaf5] transition-colors duration-300"
-          href="#">Ürünler</a>
+          href="siparis.html">Ürünler</a>
         <a class="text-[#434842] dark:text-[#c3c8c0] font-medium hover:text-[#0c2a16] dark:hover:text-[#fafaf5] transition-colors duration-300"
-          href="#">Çözümlerimiz</a>
+          href="#cozumlerimiz">Çözümlerimiz</a>
         <a class="text-[#434842] dark:text-[#c3c8c0] font-medium hover:text-[#0c2a16] dark:hover:text-[#fafaf5] transition-colors duration-300"
-          href="#">Sürdürülebilirlik</a>
+          href="#hakkimizda">Sürdürülebilirlik</a>
         <a class="text-[#434842] dark:text-[#c3c8c0] font-medium hover:text-[#0c2a16] dark:hover:text-[#fafaf5] transition-colors duration-300"
-          href="#">Kalite</a>
+          href="#hakkimizda">Kalite</a>
         <a class="text-[#434842] dark:text-[#c3c8c0] font-medium hover:text-[#0c2a16] dark:hover:text-[#fafaf5] transition-colors duration-300"
-          href="#">Kurumsal</a>
+          href="#iletisim">Kurumsal</a>
       </div>
       <div class="flex items-center gap-4">
         <div class="hidden lg:block relative">
           <input class="bg-[#e8e8e3] border-none rounded-full px-6 py-2 text-sm focus:ring-2 focus:ring-primary w-64"
             placeholder="Ara..." type="text" />
         </div>
-        <button
+        <a href="#iletisim"
           class="bg-primary text-on-primary px-6 py-2.5 rounded-lg font-semibold text-sm hover:opacity-90 transition-opacity">
           Teklif Alın
+        </a>
+        <!-- Hamburger Button (mobile only) -->
+        <button id="nav-toggle" class="md:hidden flex flex-col justify-center items-center gap-1.5 w-10 h-10 rounded-lg hover:bg-surface-container-low transition-colors" aria-label="Menüyü Aç">
+          <span class="block w-5 h-0.5 bg-primary transition-all duration-300" id="bar1"></span>
+          <span class="block w-5 h-0.5 bg-primary transition-all duration-300" id="bar2"></span>
+          <span class="block w-5 h-0.5 bg-primary transition-all duration-300" id="bar3"></span>
         </button>
+      </div>
+    </div>
+    <!-- Mobile Menu -->
+    <div id="mobile-menu" class="hidden md:hidden bg-[#fafaf5] dark:bg-[#1a1c19] border-t border-[#eeeee9] px-8 pb-6 pt-4">
+      <div class="flex flex-col space-y-4">
+        <a class="text-[#0c2a16] dark:text-[#c8ebcc] font-semibold py-2 border-b border-outline-variant/20" href="siparis.html">Ürünler</a>
+        <a class="text-[#434842] dark:text-[#c3c8c0] font-medium py-2 border-b border-outline-variant/20 hover:text-[#0c2a16]" href="#cozumlerimiz">Çözümlerimiz</a>
+        <a class="text-[#434842] dark:text-[#c3c8c0] font-medium py-2 border-b border-outline-variant/20 hover:text-[#0c2a16]" href="#hakkimizda">Sürdürülebilirlik</a>
+        <a class="text-[#434842] dark:text-[#c3c8c0] font-medium py-2 border-b border-outline-variant/20 hover:text-[#0c2a16]" href="#hakkimizda">Kalite</a>
+        <a class="text-[#434842] dark:text-[#c3c8c0] font-medium py-2 border-b border-outline-variant/20 hover:text-[#0c2a16]" href="#iletisim">Kurumsal</a>
+        <div class="pt-2">
+          <input class="w-full bg-[#e8e8e3] border-none rounded-full px-6 py-2 text-sm focus:ring-2 focus:ring-primary" placeholder="Ara..." type="text" />
+        </div>
+        <a href="#iletisim" class="bg-primary text-on-primary px-6 py-3 rounded-lg font-semibold text-sm text-center hover:opacity-90 transition-opacity">
+          Teklif Alın
+        </a>
       </div>
     </div>
     <div class="bg-[#eeeee9] dark:bg-[#2f312e] h-[1px] w-full"></div>
   </nav>
+  <script>
+    const navToggle = document.getElementById('nav-toggle');
+    const mobileMenu = document.getElementById('mobile-menu');
+    const bar1 = document.getElementById('bar1');
+    const bar2 = document.getElementById('bar2');
+    const bar3 = document.getElementById('bar3');
+    navToggle.addEventListener('click', () => {
+      const isOpen = !mobileMenu.classList.contains('hidden');
+      mobileMenu.classList.toggle('hidden');
+      if (!isOpen) {
+        bar1.style.transform = 'translateY(8px) rotate(45deg)';
+        bar2.style.opacity = '0';
+        bar3.style.transform = 'translateY(-8px) rotate(-45deg)';
+      } else {
+        bar1.style.transform = '';
+        bar2.style.opacity = '';
+        bar3.style.transform = '';
+      }
+    });
+    // Close mobile menu when a link is clicked
+    mobileMenu.querySelectorAll('a').forEach(link => {
+      link.addEventListener('click', () => {
+        mobileMenu.classList.add('hidden');
+        bar1.style.transform = '';
+        bar2.style.opacity = '';
+        bar3.style.transform = '';
+      });
+    });
+  </script>
   <main>
     <section class="relative min-h-[870px] flex items-center overflow-hidden">
       <div class="absolute inset-0 z-0">
@@ -140,12 +191,12 @@
           src="https://lh3.googleusercontent.com/aida-public/AB6AXuCPxPowgnEyuz5b5tuY--a2L9lrN9ePxDP7fp_SWMFUPzKAb4j0lOv4rI4-85mEqySN7vor-MCz4Q45FpXe90UCYea_uzJibnX7ZFewDlaIvRn88Zw5-JnfCyXEiy3Ulra1KJbTSthYPT5xmhoI0iZqA8gfmVvX_-L_A9cOVr1s3oq1FFDcF0UgCGZ-Q8W5Ch5s9aiMqWljX3eqFARJ5nHn171CH850ubkQ9pKwJv-fzD1cjFHpo_D4bqwqiv6ksISh85Yp5hqyqQ" />
         <div class="absolute inset-0 bg-gradient-to-r from-background via-background/60 to-transparent"></div>
       </div>
-      <div class="container mx-auto px-8 relative z-10 grid md:grid-cols-2 gap-12 items-center">
+      <div class="container mx-auto px-4 md:px-8 relative z-10 grid md:grid-cols-2 gap-12 items-center">
         <div class="max-w-2xl">
           <span
             class="inline-block px-4 py-1.5 rounded-full bg-primary-fixed text-on-primary-fixed-variant text-xs font-bold tracking-widest uppercase mb-6">Harmond
             GmbH Hassasiyeti</span>
-          <h1 class="text-6xl md:text-7xl font-extrabold tracking-tighter text-primary leading-[1.05] mb-8">
+          <h1 class="text-4xl sm:text-5xl md:text-7xl font-extrabold tracking-tighter text-primary leading-[1.05] mb-8">
             Profesyonel Hijyen ve Ambalaj Çözümleri
           </h1>
           <p class="text-xl text-on-surface-variant font-medium leading-relaxed mb-10 max-w-lg">
@@ -166,8 +217,8 @@
         </div>
       </div>
     </section>
-    <section class="py-24 bg-surface-container-low">
-      <div class="max-w-[1440px] mx-auto px-8">
+    <section id="hakkimizda" class="py-24 bg-surface-container-low">
+      <div class="max-w-[1440px] mx-auto px-4 md:px-8">
         <div class="flex flex-col md:flex-row gap-16 items-center">
           <div class="w-full md:w-1/2 relative">
             <div class="aspect-[4/5] rounded-[2rem] overflow-hidden shadow-2xl relative z-10">
@@ -211,8 +262,8 @@
         </div>
       </div>
     </section>
-    <section class="py-24 bg-background">
-      <div class="max-w-[1440px] mx-auto px-8">
+    <section id="iletisim" class="py-24 bg-background">
+      <div class="max-w-[1440px] mx-auto px-4 md:px-8">
         <div class="bg-primary-container rounded-[3rem] p-12 md:p-20 relative overflow-hidden text-on-primary">
           <div class="absolute top-0 right-0 w-1/2 h-full opacity-10">
             <span class="material-symbols-outlined text-[30rem] absolute -top-20 -right-20">domain</span>
@@ -287,7 +338,7 @@
   </main>
   <footer
     class="bg-[#eeeee9] dark:bg-[#1a1c19] text-[#0c2a16] dark:text-[#c8ebcc] font-['Be_Vietnam_Pro'] text-sm full-width rounded-t-none">
-    <div class="grid grid-cols-1 md:grid-cols-4 gap-12 px-12 py-20 max-w-[1440px] mx-auto">
+    <div class="grid grid-cols-1 md:grid-cols-4 gap-12 px-4 md:px-12 py-20 max-w-[1440px] mx-auto">
       <div class="md:col-span-1">
         <div class="text-xl font-bold text-[#0c2a16] dark:text-[#fafaf5] mb-6">Harmond GmbH</div>
         <div class="text-xs uppercase tracking-widest opacity-60 mb-6">Culinary Curator Precision</div>
@@ -301,16 +352,16 @@
         <ul class="space-y-4">
           <li><a
               class="text-[#434842] dark:text-[#c3c8c0] hover:text-[#0c2a16] dark:hover:text-[#fafaf5] transition-all"
-              href="#">Ürünler</a></li>
+              href="siparis.html">Ürünler</a></li>
           <li><a
               class="text-[#434842] dark:text-[#c3c8c0] hover:text-[#0c2a16] dark:hover:text-[#fafaf5] transition-all"
-              href="#">Sürdürülebilirlik</a></li>
+              href="#hakkimizda">Sürdürülebilirlik</a></li>
           <li><a
               class="text-[#434842] dark:text-[#c3c8c0] hover:text-[#0c2a16] dark:hover:text-[#fafaf5] transition-all"
-              href="#">Vaka Analizleri</a></li>
+              href="#hakkimizda">Vaka Analizleri</a></li>
           <li><a
               class="text-[#434842] dark:text-[#c3c8c0] hover:text-[#0c2a16] dark:hover:text-[#fafaf5] transition-all"
-              href="#">Kalite Kontrol</a></li>
+              href="#hakkimizda">Kalite Kontrol</a></li>
         </ul>
       </div>
       <div>
@@ -318,16 +369,16 @@
         <ul class="space-y-4">
           <li><a
               class="text-[#434842] dark:text-[#c3c8c0] hover:text-[#0c2a16] dark:hover:text-[#fafaf5] transition-all"
-              href="#">Gizlilik Politikası</a></li>
+              href="#iletisim">Gizlilik Politikası</a></li>
           <li><a
               class="text-[#434842] dark:text-[#c3c8c0] hover:text-[#0c2a16] dark:hover:text-[#fafaf5] transition-all"
-              href="#">Kullanım Şartları</a></li>
+              href="#iletisim">Kullanım Şartları</a></li>
           <li><a
               class="text-[#434842] dark:text-[#c3c8c0] hover:text-[#0c2a16] dark:hover:text-[#fafaf5] transition-all"
-              href="#">Güvenlik Standartları</a></li>
+              href="#hakkimizda">Güvenlik Standartları</a></li>
           <li><a
               class="text-[#434842] dark:text-[#c3c8c0] hover:text-[#0c2a16] dark:hover:text-[#fafaf5] transition-all"
-              href="#">MSDS Belgeleri</a></li>
+              href="#iletisim">MSDS Belgeleri</a></li>
         </ul>
       </div>
       <div>
@@ -335,10 +386,10 @@
         <ul class="space-y-4">
           <li><a
               class="text-[#434842] dark:text-[#c3c8c0] hover:text-[#0c2a16] dark:hover:text-[#fafaf5] transition-all"
-              href="#">Global Lojistik</a></li>
+              href="#iletisim">Global Lojistik</a></li>
           <li><a
               class="text-[#434842] dark:text-[#c3c8c0] hover:text-[#0c2a16] dark:hover:text-[#fafaf5] transition-all"
-              href="#">Destek Masası</a></li>
+              href="#iletisim">Destek Masası</a></li>
           <li class="pt-4 flex gap-4">
             <span class="material-symbols-outlined text-[#0c2a16] dark:text-[#fafaf5] cursor-pointer">public</span>
             <span
@@ -348,7 +399,7 @@
       </div>
     </div>
     <div
-      class="max-w-[1440px] mx-auto px-12 py-8 border-t border-[#0c2a16]/5 dark:border-[#c8ebcc]/5 text-center text-[#434842] dark:text-[#c3c8c0]">
+      class="max-w-[1440px] mx-auto px-4 md:px-12 py-8 border-t border-[#0c2a16]/5 dark:border-[#c8ebcc]/5 text-center text-[#434842] dark:text-[#c3c8c0]">
       © 2024 Harmond GmbH. Profesyonel Gastronomi İçin Hassas Hijyen. Tüm hakları saklıdır.</div>
   </footer>
 </body>

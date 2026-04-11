@@ -89,14 +89,14 @@
 <header class="fixed top-0 w-full z-50 bg-[#fafaf5]/80 backdrop-blur-xl shadow-sm shadow-[#0c2a16]/5">
 <div class="flex justify-between items-center h-20 px-8 max-w-[1920px] mx-auto">
 <div class="flex items-center gap-8">
-<span class="text-2xl font-bold tracking-tighter text-[#0c2a16]">Harmond GmbH</span>
+<a href="index.html" class="text-2xl font-bold tracking-tighter text-[#0c2a16] hover:opacity-80 transition-opacity">Harmond GmbH</a>
 <nav class="hidden md:flex gap-6 font-['Plus_Jakarta_Sans'] tracking-tight text-sm font-semibold">
-<a class="text-[#0c2a16] border-b-2 border-[#0c2a16] pb-2" href="#">Bardaklar</a>
-<a class="text-[#434842] hover:text-[#0c2a16] transition-colors" href="#">Kapaklar</a>
-<a class="text-[#434842] hover:text-[#0c2a16] transition-colors" href="#">Gıda Kapları</a>
-<a class="text-[#434842] hover:text-[#0c2a16] transition-colors" href="#">Çatal-Kaşık-Bıçak</a>
-<a class="text-[#434842] hover:text-[#0c2a16] transition-colors" href="#">Paket Servis</a>
-<a class="text-[#434842] hover:text-[#0c2a16] transition-colors" href="#">Ekolojik</a>
+<a class="text-[#0c2a16] border-b-2 border-[#0c2a16] pb-2" href="siparis.html">Bardaklar</a>
+<a class="text-[#434842] hover:text-[#0c2a16] transition-colors" href="siparis.html">Kapaklar</a>
+<a class="text-[#434842] hover:text-[#0c2a16] transition-colors" href="siparis.html">Gıda Kapları</a>
+<a class="text-[#434842] hover:text-[#0c2a16] transition-colors" href="siparis.html">Çatal-Kaşık-Bıçak</a>
+<a class="text-[#434842] hover:text-[#0c2a16] transition-colors" href="siparis.html">Paket Servis</a>
+<a class="text-[#434842] hover:text-[#0c2a16] transition-colors" href="siparis.html">Ekolojik</a>
 </nav>
 </div>
 <div class="flex items-center gap-4">
@@ -104,20 +104,72 @@
 <span class="material-symbols-outlined text-on-surface-variant text-sm">search</span>
 <input class="bg-transparent border-none focus:ring-0 text-sm w-48 placeholder:text-on-surface-variant" placeholder="Ürün ara..." type="text"/>
 </div>
-<button class="p-2 hover:bg-[#f4f4ef] rounded-lg transition-all active:scale-95 duration-200">
+<button class="p-2 hover:bg-[#f4f4ef] rounded-lg transition-all active:scale-95 duration-200" aria-label="Sepet">
 <span class="material-symbols-outlined text-[#0c2a16]">shopping_cart</span>
 </button>
-<button class="p-2 hover:bg-[#f4f4ef] rounded-lg transition-all active:scale-95 duration-200">
+<button class="p-2 hover:bg-[#f4f4ef] rounded-lg transition-all active:scale-95 duration-200" aria-label="Hesap">
 <span class="material-symbols-outlined text-[#0c2a16]">person</span>
 </button>
+<!-- Hamburger Button (mobile only) -->
+<button id="nav-toggle" class="md:hidden flex flex-col justify-center items-center gap-1.5 w-10 h-10 rounded-lg hover:bg-surface-container transition-colors" aria-label="Menüyü Aç">
+<span class="block w-5 h-0.5 bg-primary transition-all duration-300" id="bar1"></span>
+<span class="block w-5 h-0.5 bg-primary transition-all duration-300" id="bar2"></span>
+<span class="block w-5 h-0.5 bg-primary transition-all duration-300" id="bar3"></span>
+</button>
+</div>
+</div>
+<!-- Mobile Menu -->
+<div id="mobile-menu" class="hidden md:hidden bg-[#fafaf5] border-t border-[#eeeee9] px-6 pb-6 pt-4">
+<div class="flex flex-col space-y-1">
+<a class="flex items-center gap-2 px-3 py-3 rounded-lg font-semibold text-[#0c2a16] bg-surface-container-low" href="siparis.html">Bardaklar</a>
+<a class="flex items-center gap-2 px-3 py-3 rounded-lg text-[#434842] hover:bg-surface-container-low hover:text-[#0c2a16] transition-colors" href="siparis.html">Kapaklar</a>
+<a class="flex items-center gap-2 px-3 py-3 rounded-lg text-[#434842] hover:bg-surface-container-low hover:text-[#0c2a16] transition-colors" href="siparis.html">Gıda Kapları</a>
+<a class="flex items-center gap-2 px-3 py-3 rounded-lg text-[#434842] hover:bg-surface-container-low hover:text-[#0c2a16] transition-colors" href="siparis.html">Çatal-Kaşık-Bıçak</a>
+<a class="flex items-center gap-2 px-3 py-3 rounded-lg text-[#434842] hover:bg-surface-container-low hover:text-[#0c2a16] transition-colors" href="siparis.html">Paket Servis</a>
+<a class="flex items-center gap-2 px-3 py-3 rounded-lg text-[#434842] hover:bg-surface-container-low hover:text-[#0c2a16] transition-colors" href="siparis.html">Ekolojik</a>
+<div class="pt-3 flex items-center bg-surface-container-high rounded-full px-4 py-2 gap-2">
+<span class="material-symbols-outlined text-on-surface-variant text-sm">search</span>
+<input class="bg-transparent border-none focus:ring-0 text-sm flex-1 placeholder:text-on-surface-variant" placeholder="Ürün ara..." type="text"/>
+</div>
+<a href="index.html" class="flex items-center justify-center gap-2 px-4 py-3 mt-2 rounded-lg border border-outline-variant text-[#0c2a16] font-semibold text-sm hover:bg-surface-container-low transition-colors">
+<span class="material-symbols-outlined text-sm">arrow_back</span> Ana Sayfa
+</a>
 </div>
 </div>
 <div class="bg-[#eeeee9] h-[1px] w-full absolute bottom-0 opacity-50"></div>
 </header>
+<script>
+  const navToggle = document.getElementById('nav-toggle');
+  const mobileMenu = document.getElementById('mobile-menu');
+  const bar1 = document.getElementById('bar1');
+  const bar2 = document.getElementById('bar2');
+  const bar3 = document.getElementById('bar3');
+  navToggle.addEventListener('click', () => {
+    const isOpen = !mobileMenu.classList.contains('hidden');
+    mobileMenu.classList.toggle('hidden');
+    if (!isOpen) {
+      bar1.style.transform = 'translateY(8px) rotate(45deg)';
+      bar2.style.opacity = '0';
+      bar3.style.transform = 'translateY(-8px) rotate(-45deg)';
+    } else {
+      bar1.style.transform = '';
+      bar2.style.opacity = '';
+      bar3.style.transform = '';
+    }
+  });
+  mobileMenu.querySelectorAll('a').forEach(link => {
+    link.addEventListener('click', () => {
+      mobileMenu.classList.add('hidden');
+      bar1.style.transform = '';
+      bar2.style.opacity = '';
+      bar3.style.transform = '';
+    });
+  });
+</script>
 <main class="pt-20">
 <!-- Sub-Categories / Filter Bar -->
 <section class="bg-surface-container-low py-6 sticky top-20 z-40 border-b border-outline-variant/10">
-<div class="max-w-[1920px] mx-auto px-12">
+<div class="max-w-[1920px] mx-auto px-4 md:px-12">
 <div class="flex items-center gap-4 overflow-x-auto hide-scrollbar">
 <button class="flex items-center gap-2 px-5 py-2.5 bg-primary text-white rounded-full text-sm font-medium whitespace-nowrap">
 <span class="material-symbols-outlined text-sm">local_cafe</span> Karton bardak
@@ -145,7 +197,7 @@
 </div>
 </section>
 <!-- Product Grid (5 columns, 3 rows = 15 products) -->
-<section class="max-w-[1920px] mx-auto px-12 py-12">
+<section class="max-w-[1920px] mx-auto px-4 md:px-12 py-12">
 <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 xl:grid-cols-5 gap-8">
 <!-- Item 1 -->
 <div class="group bg-surface-container-lowest rounded-xl overflow-hidden transition-all duration-300 hover:-translate-y-1">
@@ -452,10 +504,10 @@
 </div>
 </section>
 <!-- Order Summary Section (with distinct green border) -->
-<section class="max-w-[1920px] mx-auto px-12 py-12">
+<section class="max-w-[1920px] mx-auto px-4 md:px-12 py-12">
 <div class="bg-surface-container-low rounded-[2rem] p-8 border-2 border-primary">
 <h2 class="font-headline text-2xl font-bold text-primary mb-8 tracking-tight">Sipariş Özeti</h2>
-<div class="overflow-hidden bg-surface-container-lowest rounded-2xl">
+<div class="overflow-x-auto bg-surface-container-lowest rounded-2xl">
 <table class="w-full text-left">
 <thead class="bg-surface-variant/30 text-on-surface-variant text-xs uppercase tracking-widest font-bold">
 <tr>
@@ -515,13 +567,13 @@
 </main>
 <!-- Footer -->
 <footer class="w-full rounded-t-[2rem] mt-20 bg-[#eeeee9] text-[#0c2a16]">
-<div class="flex flex-col md:flex-row justify-between items-center px-12 py-10 w-full font-['Be_Vietnam_Pro'] text-xs uppercase tracking-widest">
+<div class="flex flex-col md:flex-row justify-between items-center px-4 md:px-12 py-10 w-full font-['Be_Vietnam_Pro'] text-xs uppercase tracking-widest">
 <span class="mb-4 md:mb-0">© 2024 THE CULINARY CURATOR. PROFESSIONAL HYGIENE &amp; PACKAGING SOLUTIONS.</span>
-<div class="flex gap-8">
-<a class="text-[#434842] hover:opacity-70 transition-opacity" href="#">Privacy Policy</a>
-<a class="text-[#434842] hover:opacity-70 transition-opacity" href="#">Terms of Service</a>
-<a class="text-[#434842] hover:opacity-70 transition-opacity font-bold" href="#">Bulk Orders</a>
-<a class="text-[#434842] hover:opacity-70 transition-opacity" href="#">Contact Us</a>
+<div class="flex flex-wrap justify-center gap-6 md:gap-8">
+<a class="text-[#434842] hover:opacity-70 transition-opacity" href="index.html#iletisim">Privacy Policy</a>
+<a class="text-[#434842] hover:opacity-70 transition-opacity" href="index.html#iletisim">Terms of Service</a>
+<a class="text-[#434842] hover:opacity-70 transition-opacity font-bold" href="siparis.html">Bulk Orders</a>
+<a class="text-[#434842] hover:opacity-70 transition-opacity" href="index.html#iletisim">Contact Us</a>
 </div>
 </div>
 </footer>
