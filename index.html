@@ -1,0 +1,356 @@
+<!DOCTYPE html>
+
+<html class="light" lang="tr">
+
+<head>
+  <meta charset="utf-8" />
+  <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+  <title>Harmond GmbH | Profesyonel Hijyen ve Ambalaj Çözümleri</title>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;family=Be+Vietnam+Pro:wght@300;400;500;600&amp;display=swap"
+    rel="stylesheet" />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+    rel="stylesheet" />
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          "colors": {
+            "outline": "#747872",
+            "on-primary-container": "#8bac8f",
+            "error": "#ba1a1a",
+            "surface-bright": "#fafaf5",
+            "background": "#fafaf5",
+            "on-error-container": "#93000a",
+            "primary-fixed": "#c8ebcc",
+            "tertiary-container": "#26402c",
+            "error-container": "#ffdad6",
+            "surface-container-high": "#e8e8e3",
+            "on-tertiary-fixed-variant": "#334d38",
+            "tertiary-fixed-dim": "#b0ceb2",
+            "on-primary": "#ffffff",
+            "surface-dim": "#dadad5",
+            "on-primary-fixed-variant": "#2f4d36",
+            "primary-fixed-dim": "#adcfb1",
+            "primary-container": "#22402a",
+            "inverse-surface": "#2f312e",
+            "secondary-container": "#d9e2d6",
+            "on-background": "#1a1c19",
+            "inverse-primary": "#adcfb1",
+            "secondary-fixed-dim": "#c0c9bd",
+            "surface-variant": "#e3e3de",
+            "on-secondary-fixed": "#151e16",
+            "surface-container-low": "#f4f4ef",
+            "on-tertiary-container": "#8eac91",
+            "on-surface-variant": "#434842",
+            "on-secondary-fixed-variant": "#404940",
+            "primary": "#0c2a16",
+            "surface-container-lowest": "#ffffff",
+            "on-tertiary": "#ffffff",
+            "tertiary-fixed": "#cceace",
+            "surface": "#fafaf5",
+            "secondary-fixed": "#dce5d8",
+            "inverse-on-surface": "#f1f1ec",
+            "on-tertiary-fixed": "#07200f",
+            "on-secondary": "#ffffff",
+            "on-primary-fixed": "#03210e",
+            "surface-container-highest": "#e3e3de",
+            "on-error": "#ffffff",
+            "tertiary": "#102a17",
+            "surface-tint": "#47654d",
+            "outline-variant": "#c3c8c0",
+            "on-surface": "#1a1c19",
+            "secondary": "#586157",
+            "on-secondary-container": "#5c655b",
+            "surface-container": "#eeeee9"
+          },
+          "borderRadius": {
+            "DEFAULT": "0.25rem",
+            "lg": "0.5rem",
+            "xl": "0.75rem",
+            "full": "9999px"
+          },
+          "fontFamily": {
+            "headline": ["Plus Jakarta Sans"],
+            "body": ["Be Vietnam Pro"],
+            "label": ["Be Vietnam Pro"]
+          }
+        },
+      },
+    }
+  </script>
+  <style>
+    .material-symbols-outlined {
+      font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+    }
+
+    body {
+      font-family: 'Be Vietnam Pro', sans-serif;
+    }
+
+    h1,
+    h2,
+    h3,
+    .headline {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+    }
+  </style>
+</head>
+
+<body class="bg-background text-on-background selection:bg-primary-fixed selection:text-on-primary-fixed">
+  <nav
+    class="bg-[#fafaf5]/80 dark:bg-[#1a1c19]/80 backdrop-blur-xl font-['Plus_Jakarta_Sans'] tracking-tight docked full-width top-0 sticky z-50">
+    <div class="flex justify-between items-center px-8 py-4 max-w-[1440px] mx-auto w-full">
+      <div class="text-2xl font-bold tracking-tighter text-[#0c2a16] dark:text-[#fafaf5]">Harmond GmbH <span
+          class="font-light text-primary/60 dark:text-white/60 mx-2">|</span> <span
+          class="text-lg font-medium opacity-80">Ambalaj Çözümleri</span></div>
+      <div class="hidden md:flex items-center space-x-8">
+        <a class="text-[#0c2a16] dark:text-[#c8ebcc] font-semibold border-b-2 border-[#0c2a16] dark:border-[#c8ebcc] pb-1 hover:text-[#0c2a16] dark:hover:text-[#fafaf5] transition-colors duration-300"
+          href="#">Ürünler</a>
+        <a class="text-[#434842] dark:text-[#c3c8c0] font-medium hover:text-[#0c2a16] dark:hover:text-[#fafaf5] transition-colors duration-300"
+          href="#">Çözümlerimiz</a>
+        <a class="text-[#434842] dark:text-[#c3c8c0] font-medium hover:text-[#0c2a16] dark:hover:text-[#fafaf5] transition-colors duration-300"
+          href="#">Sürdürülebilirlik</a>
+        <a class="text-[#434842] dark:text-[#c3c8c0] font-medium hover:text-[#0c2a16] dark:hover:text-[#fafaf5] transition-colors duration-300"
+          href="#">Kalite</a>
+        <a class="text-[#434842] dark:text-[#c3c8c0] font-medium hover:text-[#0c2a16] dark:hover:text-[#fafaf5] transition-colors duration-300"
+          href="#">Kurumsal</a>
+      </div>
+      <div class="flex items-center gap-4">
+        <div class="hidden lg:block relative">
+          <input class="bg-[#e8e8e3] border-none rounded-full px-6 py-2 text-sm focus:ring-2 focus:ring-primary w-64"
+            placeholder="Ara..." type="text" />
+        </div>
+        <button
+          class="bg-primary text-on-primary px-6 py-2.5 rounded-lg font-semibold text-sm hover:opacity-90 transition-opacity">
+          Teklif Alın
+        </button>
+      </div>
+    </div>
+    <div class="bg-[#eeeee9] dark:bg-[#2f312e] h-[1px] w-full"></div>
+  </nav>
+  <main>
+    <section class="relative min-h-[870px] flex items-center overflow-hidden">
+      <div class="absolute inset-0 z-0">
+        <img class="w-full h-full object-cover grayscale-[20%] contrast-[1.1]"
+          data-alt="Wide shot of a clean, modern high-end industrial warehouse with organized shelving and bright clinical lighting, minimal and professional aesthetic"
+          src="https://lh3.googleusercontent.com/aida-public/AB6AXuCPxPowgnEyuz5b5tuY--a2L9lrN9ePxDP7fp_SWMFUPzKAb4j0lOv4rI4-85mEqySN7vor-MCz4Q45FpXe90UCYea_uzJibnX7ZFewDlaIvRn88Zw5-JnfCyXEiy3Ulra1KJbTSthYPT5xmhoI0iZqA8gfmVvX_-L_A9cOVr1s3oq1FFDcF0UgCGZ-Q8W5Ch5s9aiMqWljX3eqFARJ5nHn171CH850ubkQ9pKwJv-fzD1cjFHpo_D4bqwqiv6ksISh85Yp5hqyqQ" />
+        <div class="absolute inset-0 bg-gradient-to-r from-background via-background/60 to-transparent"></div>
+      </div>
+      <div class="container mx-auto px-8 relative z-10 grid md:grid-cols-2 gap-12 items-center">
+        <div class="max-w-2xl">
+          <span
+            class="inline-block px-4 py-1.5 rounded-full bg-primary-fixed text-on-primary-fixed-variant text-xs font-bold tracking-widest uppercase mb-6">Harmond
+            GmbH Hassasiyeti</span>
+          <h1 class="text-6xl md:text-7xl font-extrabold tracking-tighter text-primary leading-[1.05] mb-8">
+            Profesyonel Hijyen ve Ambalaj Çözümleri
+          </h1>
+          <p class="text-xl text-on-surface-variant font-medium leading-relaxed mb-10 max-w-lg">
+            Fine-dining ve endüstriyel mutfaklar için yüksek performanslı hijyen sistemleri ve sürdürülebilir ambalaj
+            tedariğinde Avrupa'nın güvenilir çözüm ortağı.
+          </p>
+          <div class="flex flex-wrap gap-4">
+            <button onclick="window.location.href='siparis.html'"
+              class="bg-gradient-to-br from-primary to-primary-container text-on-primary px-8 py-4 rounded-xl font-bold text-lg flex items-center gap-3 hover:shadow-xl transition-all">
+              Ürün Sipariş Et
+              <span class="material-symbols-outlined">arrow_forward</span>
+            </button>
+            <button
+              class="bg-secondary-container text-on-secondary-container px-8 py-4 rounded-full font-bold text-lg hover:bg-surface-container-high transition-colors">
+              Kataloğu İndir
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="py-24 bg-surface-container-low">
+      <div class="max-w-[1440px] mx-auto px-8">
+        <div class="flex flex-col md:flex-row gap-16 items-center">
+          <div class="w-full md:w-1/2 relative">
+            <div class="aspect-[4/5] rounded-[2rem] overflow-hidden shadow-2xl relative z-10">
+              <img class="w-full h-full object-cover"
+                data-alt="Stockpiles of sustainable cardboard packaging and coffee cups in a neat, organized commercial distribution setting"
+                src="https://lh3.googleusercontent.com/aida-public/AB6AXuCjZXSNDrXkLHRnV8CXyk5Sh-7PEsrnbBCiKU915q4GVRaMrgS4kmaOQc7ep6rnnTq2FoYdLatxQK9YErqc2KYAoD1ASGTbaUB-RdBdpS69I3HL2G9d-2kp0SQQqWC7DfBBCPtcPClDoZs3MYJ2_D5_zGSF02QqBjRcn-sR8JgBLh5T7_pmrTW85cwC2uVw1A4sFtuSLLiLel-UO8YWz_bYxFd5RL8iQ3JRepLa3-jXY3BBn4I8gsCo3B4JhrkDBaCAS-c9ZlBkmg" />
+            </div>
+            <div class="absolute -bottom-8 -right-8 w-64 h-64 bg-primary-fixed rounded-[2rem] -z-0"></div>
+          </div>
+          <div class="w-full md:w-1/2">
+            <h2 class="text-4xl md:text-5xl font-bold tracking-tight text-primary mb-8 leading-tight">
+              Gastronomi Dünyasında Kusursuzluk Standardı
+            </h2>
+            <p class="text-lg text-on-surface-variant leading-relaxed mb-6">
+              Harmond GmbH olarak, sadece bir tedarikçi değil, hijyen ve sunum süreçlerinizin stratejik ortağıyız.
+              Modern gıda güvenliği standartlarını, butik bir özenle harmanlayarak yüksek segment gastronomi
+              işletmelerine ulaştırıyoruz.
+            </p>
+            <p class="text-lg text-on-surface-variant leading-relaxed mb-8">
+              Gıda ile temasa uygun, sürdürülebilir ambalaj çözümlerimiz ve klinik düzeydeki hijyen ekipmanlarımızla,
+              markanızın kalite algısını koruyor ve geliştiriyoruz.
+            </p>
+            <div class="grid grid-cols-1 sm:grid-cols-3 gap-6">
+              <div class="p-6 bg-surface-container-lowest rounded-2xl">
+                <span class="material-symbols-outlined text-primary text-3xl mb-4" data-weight="fill">verified</span>
+                <h3 class="font-bold text-primary mb-1 text-sm">Gıda Güvenliği</h3>
+                <p class="text-xs text-on-surface-variant">Sertifikalı ve %100 güvenli materyaller.</p>
+              </div>
+              <div class="p-6 bg-surface-container-lowest rounded-2xl">
+                <span class="material-symbols-outlined text-primary text-3xl mb-4" data-weight="fill">eco</span>
+                <h3 class="font-bold text-primary mb-1 text-sm">Ekolojik Yaklaşım</h3>
+                <p class="text-xs text-on-surface-variant">Doğada çözünebilen sürdürülebilir ürünler.</p>
+              </div>
+              <div class="p-6 bg-surface-container-lowest rounded-2xl">
+                <span class="material-symbols-outlined text-primary text-3xl mb-4" data-weight="fill">speed</span>
+                <h3 class="font-bold text-primary mb-1 text-sm">Hızlı Teslimat</h3>
+                <p class="text-xs text-on-surface-variant">Almanya merkezli lojistik ağıyla anında çözüm.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="py-24 bg-background">
+      <div class="max-w-[1440px] mx-auto px-8">
+        <div class="bg-primary-container rounded-[3rem] p-12 md:p-20 relative overflow-hidden text-on-primary">
+          <div class="absolute top-0 right-0 w-1/2 h-full opacity-10">
+            <span class="material-symbols-outlined text-[30rem] absolute -top-20 -right-20">domain</span>
+          </div>
+          <div class="grid md:grid-cols-2 gap-16 relative z-10">
+            <div>
+              <h2 class="text-4xl md:text-5xl font-bold tracking-tighter mb-8 text-on-primary">Bize Ulaşın</h2>
+              <p class="text-primary-fixed text-lg mb-12 max-w-md">
+                Toptan ambalaj siparişleriniz, teknik destek veya kurumsal iş birlikleri için ekibimizle iletişime
+                geçin.
+              </p>
+              <div class="space-y-8">
+                <div class="flex gap-6 items-start">
+                  <div class="w-12 h-12 bg-white/10 rounded-full flex items-center justify-center shrink-0">
+                    <span class="material-symbols-outlined text-primary-fixed">location_on</span>
+                  </div>
+                  <div>
+                    <h4 class="font-bold text-lg mb-1">Adres</h4>
+                    <p class="text-on-primary/80">Industriestraße 45, 60314 Frankfurt am Main, Almanya</p>
+                  </div>
+                </div>
+                <div class="flex gap-6 items-start">
+                  <div class="w-12 h-12 bg-white/10 rounded-full flex items-center justify-center shrink-0">
+                    <span class="material-symbols-outlined text-primary-fixed">call</span>
+                  </div>
+                  <div>
+                    <h4 class="font-bold text-lg mb-1">Telefon</h4>
+                    <p class="text-on-primary/80">+49 (0) 69 1234 5678</p>
+                  </div>
+                </div>
+                <div class="flex gap-6 items-start">
+                  <div class="w-12 h-12 bg-white/10 rounded-full flex items-center justify-center shrink-0">
+                    <span class="material-symbols-outlined text-primary-fixed">mail</span>
+                  </div>
+                  <div>
+                    <h4 class="font-bold text-lg mb-1">E-posta</h4>
+                    <p class="text-on-primary/80">info@harmond.de</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="bg-surface-container-lowest p-8 md:p-12 rounded-[2rem] shadow-2xl">
+              <form class="space-y-6">
+                <div>
+                  <label class="block text-on-surface font-bold mb-2">İsim Soyisim</label>
+                  <input
+                    class="w-full bg-surface-container-low border-none rounded-xl p-4 focus:ring-2 focus:ring-primary text-on-surface"
+                    type="text" />
+                </div>
+                <div>
+                  <label class="block text-on-surface font-bold mb-2">E-posta Adresi</label>
+                  <input
+                    class="w-full bg-surface-container-low border-none rounded-xl p-4 focus:ring-2 focus:ring-primary text-on-surface"
+                    type="email" />
+                </div>
+                <div>
+                  <label class="block text-on-surface font-bold mb-2">Mesajınız</label>
+                  <textarea
+                    class="w-full bg-surface-container-low border-none rounded-xl p-4 focus:ring-2 focus:ring-primary text-on-surface"
+                    rows="4"></textarea>
+                </div>
+                <button
+                  class="w-full bg-primary text-on-primary font-bold py-4 rounded-xl hover:opacity-90 transition-opacity">
+                  Mesajı Gönder
+                </button>
+              </form>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer
+    class="bg-[#eeeee9] dark:bg-[#1a1c19] text-[#0c2a16] dark:text-[#c8ebcc] font-['Be_Vietnam_Pro'] text-sm full-width rounded-t-none">
+    <div class="grid grid-cols-1 md:grid-cols-4 gap-12 px-12 py-20 max-w-[1440px] mx-auto">
+      <div class="md:col-span-1">
+        <div class="text-xl font-bold text-[#0c2a16] dark:text-[#fafaf5] mb-6">Harmond GmbH</div>
+        <div class="text-xs uppercase tracking-widest opacity-60 mb-6">Culinary Curator Precision</div>
+        <p class="text-[#434842] dark:text-[#c3c8c0] leading-relaxed">
+          Üst segment gastronomi sektörü için özel olarak tasarlanmış, hassas hijyen ve ambalaj çözümleri. Dünya
+          çapındaki uzmanların güvenilir tercihi.
+        </p>
+      </div>
+      <div>
+        <h4 class="font-bold text-[#0c2a16] dark:text-[#fafaf5] mb-6">Hızlı Bağlantılar</h4>
+        <ul class="space-y-4">
+          <li><a
+              class="text-[#434842] dark:text-[#c3c8c0] hover:text-[#0c2a16] dark:hover:text-[#fafaf5] transition-all"
+              href="#">Ürünler</a></li>
+          <li><a
+              class="text-[#434842] dark:text-[#c3c8c0] hover:text-[#0c2a16] dark:hover:text-[#fafaf5] transition-all"
+              href="#">Sürdürülebilirlik</a></li>
+          <li><a
+              class="text-[#434842] dark:text-[#c3c8c0] hover:text-[#0c2a16] dark:hover:text-[#fafaf5] transition-all"
+              href="#">Vaka Analizleri</a></li>
+          <li><a
+              class="text-[#434842] dark:text-[#c3c8c0] hover:text-[#0c2a16] dark:hover:text-[#fafaf5] transition-all"
+              href="#">Kalite Kontrol</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4 class="font-bold text-[#0c2a16] dark:text-[#fafaf5] mb-6">Yasal &amp; Destek</h4>
+        <ul class="space-y-4">
+          <li><a
+              class="text-[#434842] dark:text-[#c3c8c0] hover:text-[#0c2a16] dark:hover:text-[#fafaf5] transition-all"
+              href="#">Gizlilik Politikası</a></li>
+          <li><a
+              class="text-[#434842] dark:text-[#c3c8c0] hover:text-[#0c2a16] dark:hover:text-[#fafaf5] transition-all"
+              href="#">Kullanım Şartları</a></li>
+          <li><a
+              class="text-[#434842] dark:text-[#c3c8c0] hover:text-[#0c2a16] dark:hover:text-[#fafaf5] transition-all"
+              href="#">Güvenlik Standartları</a></li>
+          <li><a
+              class="text-[#434842] dark:text-[#c3c8c0] hover:text-[#0c2a16] dark:hover:text-[#fafaf5] transition-all"
+              href="#">MSDS Belgeleri</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4 class="font-bold text-[#0c2a16] dark:text-[#fafaf5] mb-6">Global Operasyon</h4>
+        <ul class="space-y-4">
+          <li><a
+              class="text-[#434842] dark:text-[#c3c8c0] hover:text-[#0c2a16] dark:hover:text-[#fafaf5] transition-all"
+              href="#">Global Lojistik</a></li>
+          <li><a
+              class="text-[#434842] dark:text-[#c3c8c0] hover:text-[#0c2a16] dark:hover:text-[#fafaf5] transition-all"
+              href="#">Destek Masası</a></li>
+          <li class="pt-4 flex gap-4">
+            <span class="material-symbols-outlined text-[#0c2a16] dark:text-[#fafaf5] cursor-pointer">public</span>
+            <span
+              class="material-symbols-outlined text-[#0c2a16] dark:text-[#fafaf5] cursor-pointer">verified_user</span>
+          </li>
+        </ul>
+      </div>
+    </div>
+    <div
+      class="max-w-[1440px] mx-auto px-12 py-8 border-t border-[#0c2a16]/5 dark:border-[#c8ebcc]/5 text-center text-[#434842] dark:text-[#c3c8c0]">
+      © 2024 Harmond GmbH. Profesyonel Gastronomi İçin Hassas Hijyen. Tüm hakları saklıdır.</div>
+  </footer>
+</body>
+
+</html>

@@ -1,0 +1,528 @@
+<!DOCTYPE html>
+
+<html class="light" lang="tr"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Culinary Curator - Modern Catalog</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;family=Be+Vietnam+Pro:wght@300;400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+          darkMode: "class",
+          theme: {
+            extend: {
+              "colors": {
+                      "surface": "#fafaf5",
+                      "on-surface-variant": "#434842",
+                      "on-error-container": "#93000a",
+                      "surface-container-low": "#f4f4ef",
+                      "on-error": "#ffffff",
+                      "tertiary-fixed": "#cceace",
+                      "on-tertiary-container": "#8eac91",
+                      "on-secondary-fixed": "#151e16",
+                      "tertiary": "#102a17",
+                      "primary-container": "#22402a",
+                      "tertiary-fixed-dim": "#b0ceb2",
+                      "primary-fixed": "#c8ebcc",
+                      "surface-container": "#eeeee9",
+                      "on-secondary-fixed-variant": "#404940",
+                      "on-primary-fixed-variant": "#2f4d36",
+                      "inverse-on-surface": "#f1f1ec",
+                      "surface-variant": "#e3e3de",
+                      "error": "#ba1a1a",
+                      "surface-container-highest": "#e3e3de",
+                      "on-primary-container": "#8bac8f",
+                      "secondary": "#586157",
+                      "primary-fixed-dim": "#adcfb1",
+                      "on-secondary": "#ffffff",
+                      "outline": "#747872",
+                      "on-primary-fixed": "#03210e",
+                      "surface-dim": "#dadad5",
+                      "secondary-container": "#d9e2d6",
+                      "surface-container-high": "#e8e8e3",
+                      "background": "#fafaf5",
+                      "surface-tint": "#47654d",
+                      "error-container": "#ffdad6",
+                      "secondary-fixed": "#dce5d8",
+                      "on-tertiary-fixed": "#07200f",
+                      "primary": "#0c2a16",
+                      "surface-container-lowest": "#ffffff",
+                      "on-tertiary-fixed-variant": "#334d38",
+                      "on-tertiary": "#ffffff",
+                      "surface-bright": "#fafaf5",
+                      "secondary-fixed-dim": "#c0c9bd",
+                      "on-surface": "#1a1c19",
+                      "on-background": "#1a1c19",
+                      "outline-variant": "#c3c8c0",
+                      "on-primary": "#ffffff",
+                      "on-secondary-container": "#5c655b",
+                      "inverse-primary": "#adcfb1",
+                      "inverse-surface": "#2f312e",
+                      "tertiary-container": "#26402c"
+              },
+              "borderRadius": {
+                      "DEFAULT": "0.25rem",
+                      "lg": "0.5rem",
+                      "xl": "0.75rem",
+                      "full": "9999px"
+              },
+              "fontFamily": {
+                      "headline": ["Plus Jakarta Sans"],
+                      "body": ["Be Vietnam Pro"],
+                      "label": ["Be Vietnam Pro"]
+              }
+            },
+          },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .hide-scrollbar::-webkit-scrollbar { display: none; }
+        .hide-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+    </style>
+</head>
+<body class="bg-surface text-on-surface font-body selection:bg-primary-fixed selection:text-on-primary-fixed">
+<!-- TopNavBar -->
+<header class="fixed top-0 w-full z-50 bg-[#fafaf5]/80 backdrop-blur-xl shadow-sm shadow-[#0c2a16]/5">
+<div class="flex justify-between items-center h-20 px-8 max-w-[1920px] mx-auto">
+<div class="flex items-center gap-8">
+<span class="text-2xl font-bold tracking-tighter text-[#0c2a16]">Harmond GmbH</span>
+<nav class="hidden md:flex gap-6 font-['Plus_Jakarta_Sans'] tracking-tight text-sm font-semibold">
+<a class="text-[#0c2a16] border-b-2 border-[#0c2a16] pb-2" href="#">Bardaklar</a>
+<a class="text-[#434842] hover:text-[#0c2a16] transition-colors" href="#">Kapaklar</a>
+<a class="text-[#434842] hover:text-[#0c2a16] transition-colors" href="#">Gıda Kapları</a>
+<a class="text-[#434842] hover:text-[#0c2a16] transition-colors" href="#">Çatal-Kaşık-Bıçak</a>
+<a class="text-[#434842] hover:text-[#0c2a16] transition-colors" href="#">Paket Servis</a>
+<a class="text-[#434842] hover:text-[#0c2a16] transition-colors" href="#">Ekolojik</a>
+</nav>
+</div>
+<div class="flex items-center gap-4">
+<div class="hidden lg:flex items-center bg-surface-container-high rounded-full px-4 py-2 gap-2">
+<span class="material-symbols-outlined text-on-surface-variant text-sm">search</span>
+<input class="bg-transparent border-none focus:ring-0 text-sm w-48 placeholder:text-on-surface-variant" placeholder="Ürün ara..." type="text"/>
+</div>
+<button class="p-2 hover:bg-[#f4f4ef] rounded-lg transition-all active:scale-95 duration-200">
+<span class="material-symbols-outlined text-[#0c2a16]">shopping_cart</span>
+</button>
+<button class="p-2 hover:bg-[#f4f4ef] rounded-lg transition-all active:scale-95 duration-200">
+<span class="material-symbols-outlined text-[#0c2a16]">person</span>
+</button>
+</div>
+</div>
+<div class="bg-[#eeeee9] h-[1px] w-full absolute bottom-0 opacity-50"></div>
+</header>
+<main class="pt-20">
+<!-- Sub-Categories / Filter Bar -->
+<section class="bg-surface-container-low py-6 sticky top-20 z-40 border-b border-outline-variant/10">
+<div class="max-w-[1920px] mx-auto px-12">
+<div class="flex items-center gap-4 overflow-x-auto hide-scrollbar">
+<button class="flex items-center gap-2 px-5 py-2.5 bg-primary text-white rounded-full text-sm font-medium whitespace-nowrap">
+<span class="material-symbols-outlined text-sm">local_cafe</span> Karton bardak
+                    </button>
+<button class="flex items-center gap-2 px-5 py-2.5 bg-secondary-fixed text-on-secondary-fixed hover:bg-secondary-fixed-dim rounded-full text-sm font-medium whitespace-nowrap transition-colors">
+<span class="material-symbols-outlined text-sm">skillet</span> Plastik bardak
+                    </button>
+<button class="flex items-center gap-2 px-5 py-2.5 bg-secondary-fixed text-on-secondary-fixed hover:bg-secondary-fixed-dim rounded-full text-sm font-medium whitespace-nowrap transition-colors">
+<span class="material-symbols-outlined text-sm">restaurant</span> Köpük bardak
+                    </button>
+<button class="flex items-center gap-2 px-5 py-2.5 bg-secondary-fixed text-on-secondary-fixed hover:bg-secondary-fixed-dim rounded-full text-sm font-medium whitespace-nowrap transition-colors">
+<span class="material-symbols-outlined text-sm">flatware</span> Double wall bardak
+                    </button>
+<button class="flex items-center gap-2 px-5 py-2.5 bg-secondary-fixed text-on-secondary-fixed hover:bg-secondary-fixed-dim rounded-full text-sm font-medium whitespace-nowrap transition-colors">
+<span class="material-symbols-outlined text-sm">delivery_dining</span> Soğuk içecek
+                    </button>
+<div class="w-px h-6 bg-outline-variant/30 mx-2"></div>
+<button class="flex items-center gap-2 px-5 py-2.5 bg-secondary-fixed text-on-secondary-fixed hover:bg-secondary-fixed-dim rounded-full text-sm font-medium whitespace-nowrap transition-colors">
+<span class="material-symbols-outlined text-sm">eco</span> Salata kapları
+                    </button>
+<button class="flex items-center gap-2 px-5 py-2.5 bg-secondary-fixed text-on-secondary-fixed hover:bg-secondary-fixed-dim rounded-full text-sm font-medium whitespace-nowrap transition-colors">
+<span class="material-symbols-outlined text-sm">inventory_2</span> Noodle / bowl
+                    </button>
+</div>
+</div>
+</section>
+<!-- Product Grid (5 columns, 3 rows = 15 products) -->
+<section class="max-w-[1920px] mx-auto px-12 py-12">
+<div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 xl:grid-cols-5 gap-8">
+<!-- Item 1 -->
+<div class="group bg-surface-container-lowest rounded-xl overflow-hidden transition-all duration-300 hover:-translate-y-1">
+<div class="aspect-square bg-surface-container-low overflow-hidden">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="Stack of minimalist white and kraft brown paper coffee cups" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBNcTUJRKKU843J84tUh1YTkzV16lsCD8xWMRqdiD36q0AvCADQA9gFCf39BcGvqQ2qbzDwiNcAs22czIikafwGKBneBSBtQbb4i-CPjz41bSyb6RP02vfcLXZZVpj5PTaQL5nQOYtsI37qqyPnnraB83B5-nyMx0IwhaaoXlq-HvkcKmAgvqICNelInIr9-yJYHzuXYujH1gQbukFX2NWsuoUb6N86eGKbxhqoA2aA7g0cVW7ooGl1KaWv-lkV5dlwGBNsnSLDcA"/>
+</div>
+<div class="p-5">
+<h3 class="font-headline text-lg font-bold text-primary tracking-tight">Karton Bardak 8oz</h3>
+<p class="text-on-surface-variant text-xs mt-1">Gıda sınıfı, sızdırmaz iç kaplama</p>
+<div class="flex items-center justify-between mt-6">
+<div class="flex items-center bg-surface-container rounded-lg px-2">
+<button class="w-8 h-8 flex items-center justify-center text-primary font-bold">-</button>
+<input class="w-10 bg-transparent border-none text-center text-sm font-bold focus:ring-0" type="text" value="1"/>
+<button class="w-8 h-8 flex items-center justify-center text-primary font-bold">+</button>
+</div>
+<button class="bg-primary text-white p-2.5 rounded-lg shadow-lg shadow-primary/10 active:scale-95 transition-all">
+<span class="material-symbols-outlined text-xl">add_shopping_cart</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Item 2 -->
+<div class="group bg-surface-container-lowest rounded-xl overflow-hidden transition-all duration-300 hover:-translate-y-1">
+<div class="aspect-square bg-surface-container-low overflow-hidden">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="Clear plastic lids for takeaway cups" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAJL9Xe11BO1_Jy6wconOAcCQl5C4k_iFpy-UWqyOSfSXxK8amA69duydy36QVYTKntqG46MSDCoh-Ox-a91HNBqSR8nSoucgiwyvVEUicwjQA3y7y2wTa3-CCyvnfTbz716Haqs5kj6w99mdneOKp76EfKW061J3GB1AvYSt72rEcDXnAFcTw3FGlLw_0KHRi63cxn43tPvd69Fg8oSwTzRW27H73F4OL-uIzFWAueZC7GuzUpdC_JLIfCtQEHWmznivUmNPQLTg"/>
+</div>
+<div class="p-5">
+<h3 class="font-headline text-lg font-bold text-primary tracking-tight">Bardak Kapağı (Düz)</h3>
+<p class="text-on-surface-variant text-xs mt-1">Yüksek şeffaflık, güvenli kilit</p>
+<div class="flex items-center justify-between mt-6">
+<div class="flex items-center bg-surface-container rounded-lg px-2">
+<button class="w-8 h-8 flex items-center justify-center text-primary font-bold">-</button>
+<input class="w-10 bg-transparent border-none text-center text-sm font-bold focus:ring-0" type="text" value="1"/>
+<button class="w-8 h-8 flex items-center justify-center text-primary font-bold">+</button>
+</div>
+<button class="bg-primary text-white p-2.5 rounded-lg shadow-lg shadow-primary/10 active:scale-95 transition-all">
+<span class="material-symbols-outlined text-xl">add_shopping_cart</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Item 3 -->
+<div class="group bg-surface-container-lowest rounded-xl overflow-hidden transition-all duration-300 hover:-translate-y-1">
+<div class="aspect-square bg-surface-container-low overflow-hidden">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="Kraft paper food containers with salad" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDqee0PsWVzKj2oTlykQwZxSbDxf79lOmKVRfvchVAdoROMZWCETEqpNRhdOZBpVhppQ4p8y_szBo1A828rD4OLAQUSOBBg0vqYTIIIrc5ebW2YDDU4JrwHAkEbn1RI_L5xsDpWOi1i9CLjBOEkokwlPCkb6_FGtFMgjynO50dSUEqmS0MFpUfl4qDGfMc_C5tWLLyfvGGffBsaAxvypLsA3BBR5MATuxdKZfz-OJlwlCdqT5B4an-pZnHJIQNOjAsz9j-tUzeS5g"/>
+</div>
+<div class="p-5">
+<h3 class="font-headline text-lg font-bold text-primary tracking-tight">Salata Kabı 1000ml</h3>
+<p class="text-on-surface-variant text-xs mt-1">Sızdırmaz kraft, PLA kaplı</p>
+<div class="flex items-center justify-between mt-6">
+<div class="flex items-center bg-surface-container rounded-lg px-2">
+<button class="w-8 h-8 flex items-center justify-center text-primary font-bold">-</button>
+<input class="w-10 bg-transparent border-none text-center text-sm font-bold focus:ring-0" type="text" value="1"/>
+<button class="w-8 h-8 flex items-center justify-center text-primary font-bold">+</button>
+</div>
+<button class="bg-primary text-white p-2.5 rounded-lg shadow-lg shadow-primary/10 active:scale-95 transition-all">
+<span class="material-symbols-outlined text-xl">add_shopping_cart</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Item 4 -->
+<div class="group bg-surface-container-lowest rounded-xl overflow-hidden transition-all duration-300 hover:-translate-y-1">
+<div class="aspect-square bg-surface-container-low overflow-hidden">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="Wooden disposable cutlery set" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDMgrLXWmekbITP1_-8OoKM4QHgvI49adkHdCOJzrqsEAaLudathXNQOpuZqIcyOss5xV_550vD-mX7st1u70iaCf23FRvLKF2pL53cyFYEhcMsUo8ZQocigwb-hOSFppDJm4K9NL0lEz8O6kCOqdxWvsMsI5eFZoYjhEkNaZ5Jzww3c42SUR8Uc_W9ormpaeo2ZeImCH5k_DIEbNCsN_3dJrdt4qN2XxTdgJOgkbstKn283LzUCTYpo9dTl60bmGsY9uDhLKmfmA"/>
+</div>
+<div class="p-5">
+<h3 class="font-headline text-lg font-bold text-primary tracking-tight">Tahta Kaşık Seti</h3>
+<p class="text-on-surface-variant text-xs mt-1">Huş ağacı, pürüzsüz yüzey</p>
+<div class="flex items-center justify-between mt-6">
+<div class="flex items-center bg-surface-container rounded-lg px-2">
+<button class="w-8 h-8 flex items-center justify-center text-primary font-bold">-</button>
+<input class="w-10 bg-transparent border-none text-center text-sm font-bold focus:ring-0" type="text" value="1"/>
+<button class="w-8 h-8 flex items-center justify-center text-primary font-bold">+</button>
+</div>
+<button class="bg-primary text-white p-2.5 rounded-lg shadow-lg shadow-primary/10 active:scale-95 transition-all">
+<span class="material-symbols-outlined text-xl">add_shopping_cart</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Item 5 -->
+<div class="group bg-surface-container-lowest rounded-xl overflow-hidden transition-all duration-300 hover:-translate-y-1">
+<div class="aspect-square bg-surface-container-low overflow-hidden">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="Kraft paper bags with handles" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAq7uAbYKyl4E7Sh4v4we-pYyZDCI70DSoH7ASvAxzZbNnur8KCFUKLYN6I2E1CHM-RGX6Cf7IBvjjfV7_QR-qAlZRUfTm2Aqd4UJNuoaC7NBmj2O9eZ1swW_jMTmEskoWLyUp5KXihtz4F73PzBphkV3uURrHQo6AILhueKX50okK8rrtqt_YOePal5ZgE_lsJ4Bt68dAL6z2cmWr08PYJY8cpaah42z3ijyfEbPa4g1DceWYWMPcdSX80BpVXb5Lp8okrCrJ2LQ"/>
+</div>
+<div class="p-5">
+<h3 class="font-headline text-lg font-bold text-primary tracking-tight">Kraft Çanta (Large)</h3>
+<p class="text-on-surface-variant text-xs mt-1">Dayanıklı burgu saplı kağıt</p>
+<div class="flex items-center justify-between mt-6">
+<div class="flex items-center bg-surface-container rounded-lg px-2">
+<button class="w-8 h-8 flex items-center justify-center text-primary font-bold">-</button>
+<input class="w-10 bg-transparent border-none text-center text-sm font-bold focus:ring-0" type="text" value="1"/>
+<button class="w-8 h-8 flex items-center justify-center text-primary font-bold">+</button>
+</div>
+<button class="bg-primary text-white p-2.5 rounded-lg shadow-lg shadow-primary/10 active:scale-95 transition-all">
+<span class="material-symbols-outlined text-xl">add_shopping_cart</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Row 2 -->
+<!-- Item 6 -->
+<div class="group bg-surface-container-lowest rounded-xl overflow-hidden transition-all duration-300 hover:-translate-y-1">
+<div class="aspect-square bg-surface-container-low overflow-hidden">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="White cocktail napkins" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC7x78-CqPYvP_W80Ele2ht7WIyZyeyWmmSSvRELO67aGgvIPgp657XCnFv7GC-rHp3Sc5Rg_rVEQCODv0tk8Q1sbKYrb8iJXItqVZwhnwfp-HXTQLAWwYmchMRTzi7Vmu_XWZEpnwqDDIi3DKjkGS1X8k5SVvAFgU4pWriQ5MCjrbz3V8KFsD6p-UVFnlIiNxhTuHoV-HW3gh_UCc1Za91gslV7pisDGO7uk-JTUXfDai0gab_rgEv2ryqY1dRYqvM4wueMuRJHA"/>
+</div>
+<div class="p-5">
+<h3 class="font-headline text-lg font-bold text-primary tracking-tight">Peçete 33x33</h3>
+<p class="text-on-surface-variant text-xs mt-1">Çift katlı, ultra yumuşak</p>
+<div class="flex items-center justify-between mt-6">
+<div class="flex items-center bg-surface-container rounded-lg px-2">
+<button class="w-8 h-8 flex items-center justify-center text-primary font-bold">-</button>
+<input class="w-10 bg-transparent border-none text-center text-sm font-bold focus:ring-0" type="text" value="1"/>
+<button class="w-8 h-8 flex items-center justify-center text-primary font-bold">+</button>
+</div>
+<button class="bg-primary text-white p-2.5 rounded-lg shadow-lg shadow-primary/10 active:scale-95 transition-all">
+<span class="material-symbols-outlined text-xl">add_shopping_cart</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Item 7 -->
+<div class="group bg-surface-container-lowest rounded-xl overflow-hidden transition-all duration-300 hover:-translate-y-1">
+<div class="aspect-square bg-surface-container-low overflow-hidden">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="Nitrile gloves box" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBoVEFJQ050WpFUPv7dk5AzMGbCDFLIT9U3fFp3NM8omSME9A4odkK3ynZm9g-LX2lmCPSyzRMgdwQew_sucrB136mgLD9sU-b0vmmlLQ8_wBBXeMRiffmr4yDx3LEcRwk3LLeC60RFJdJEOXtbM0ZVjHDtcv-25MKr6aJtdXtZZcHeICwvi72R1eRT_La80sWxOOTm2VyVjULULgOtfVYrza2kCIUWEMdMes5ZK_YhbTn438_qLbDhu6UoSqy-l0TFlhNHBvxZCg"/>
+</div>
+<div class="p-5">
+<h3 class="font-headline text-lg font-bold text-primary tracking-tight">Nitril Eldiven (Blue)</h3>
+<p class="text-on-surface-variant text-xs mt-1">Pudrasız, yüksek mukavemet</p>
+<div class="flex items-center justify-between mt-6">
+<div class="flex items-center bg-surface-container rounded-lg px-2">
+<button class="w-8 h-8 flex items-center justify-center text-primary font-bold">-</button>
+<input class="w-10 bg-transparent border-none text-center text-sm font-bold focus:ring-0" type="text" value="1"/>
+<button class="w-8 h-8 flex items-center justify-center text-primary font-bold">+</button>
+</div>
+<button class="bg-primary text-white p-2.5 rounded-lg shadow-lg shadow-primary/10 active:scale-95 transition-all">
+<span class="material-symbols-outlined text-xl">add_shopping_cart</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Item 8 -->
+<div class="group bg-surface-container-lowest rounded-xl overflow-hidden transition-all duration-300 hover:-translate-y-1">
+<div class="aspect-square bg-surface-container-low overflow-hidden">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="Double wall ripple coffee cups" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBSmWXJNswoG7Zs3LojvaAUx2_agoGBz1Ibp66DwsvOmM8g73ATwzTXegHs8oAak6zvVib3xr2hdK876R51bItlXqwuZ68Yw1_CemBMEaN6PqrtSoaZxLnxw-5Ve1muuH6wpKov4nzN6owQ94oCSeS2kCw5yH1EVI2dhJF9TdysJ75dky5pOtX8o4_JWdbpgvmgEIkywNe6ygFK2fjQk0-_iewOogRLE8xCEKWIM03a8H1VaXCKeu5Gytdr8ImxMK-TWNOobIW9lA"/>
+</div>
+<div class="p-5">
+<h3 class="font-headline text-lg font-bold text-primary tracking-tight">Double Wall 12oz</h3>
+<p class="text-on-surface-variant text-xs mt-1">Isı korumalı tırtıklı yüzey</p>
+<div class="flex items-center justify-between mt-6">
+<div class="flex items-center bg-surface-container rounded-lg px-2">
+<button class="w-8 h-8 flex items-center justify-center text-primary font-bold">-</button>
+<input class="w-10 bg-transparent border-none text-center text-sm font-bold focus:ring-0" type="text" value="1"/>
+<button class="w-8 h-8 flex items-center justify-center text-primary font-bold">+</button>
+</div>
+<button class="bg-primary text-white p-2.5 rounded-lg shadow-lg shadow-primary/10 active:scale-95 transition-all">
+<span class="material-symbols-outlined text-xl">add_shopping_cart</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Item 9 -->
+<div class="group bg-surface-container-lowest rounded-xl overflow-hidden transition-all duration-300 hover:-translate-y-1">
+<div class="aspect-square bg-surface-container-low overflow-hidden">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="Modern bowl food container" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD9HMpKpI6UwMS12KyO8Jfv5lucofWOkxyHD7p01_DY4Rs9GXAPc9Z_Xmko7HBdmm0hesZK7RwJvf4P4x8WxCY9KMEb7YvXeAbRIeNMd4gNGZx3-9uxw7A5IfHq80O2OS5bVMWFcERpmcnIlZb_FWn9-rft8Qsk8Rv0DUKC__RZ4quZ9LHinkFvPgMeYVCLlpLayYLEU3PtyoHrhpo50u5xaf98iL4Y-8dsfc3Lv-fYXpohQIXhjruNuAcNulou0-J4vPzA5g9htw"/>
+</div>
+<div class="p-5">
+<h3 class="font-headline text-lg font-bold text-primary tracking-tight">Bowl Kap 750ml</h3>
+<p class="text-on-surface-variant text-xs mt-1">Sızdırmaz şeffaf kapaklı</p>
+<div class="flex items-center justify-between mt-6">
+<div class="flex items-center bg-surface-container rounded-lg px-2">
+<button class="w-8 h-8 flex items-center justify-center text-primary font-bold">-</button>
+<input class="w-10 bg-transparent border-none text-center text-sm font-bold focus:ring-0" type="text" value="1"/>
+<button class="w-8 h-8 flex items-center justify-center text-primary font-bold">+</button>
+</div>
+<button class="bg-primary text-white p-2.5 rounded-lg shadow-lg shadow-primary/10 active:scale-95 transition-all">
+<span class="material-symbols-outlined text-xl">add_shopping_cart</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Item 10 -->
+<div class="group bg-surface-container-lowest rounded-xl overflow-hidden transition-all duration-300 hover:-translate-y-1">
+<div class="aspect-square bg-surface-container-low overflow-hidden">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="Eco friendly packaging items" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAH84Xq3MTcKCvaRmEQA6-lcNoe7W_U-AR-3G5-noQQf07lbyHaaXci_Ln0Fen2PdvAdo-paYfT2YDkSNzyjRb_EuBTAQ68uJebLJ_wZ6j6ieSk3bUCC6uPMG2pG5AFohcv4DHrvcCabkPIVLpQViPJKxrKA_L-IDBcS5WjpeBRS0EYyQJUb4DBjF0AnBHH9bh3LIyae_n9ER11Rj2IYbW6lnRXMaM3NfqCtWr3BPG_SNQSnSVEpMTywWLUbL0L16vKOE79DcccRw"/>
+</div>
+<div class="p-5">
+<h3 class="font-headline text-lg font-bold text-primary tracking-tight">Eko Tatlı Kabı</h3>
+<p class="text-on-surface-variant text-xs mt-1">Biyobozunur mısır nişastası</p>
+<div class="flex items-center justify-between mt-6">
+<div class="flex items-center bg-surface-container rounded-lg px-2">
+<button class="w-8 h-8 flex items-center justify-center text-primary font-bold">-</button>
+<input class="w-10 bg-transparent border-none text-center text-sm font-bold focus:ring-0" type="text" value="1"/>
+<button class="w-8 h-8 flex items-center justify-center text-primary font-bold">+</button>
+</div>
+<button class="bg-primary text-white p-2.5 rounded-lg shadow-lg shadow-primary/10 active:scale-95 transition-all">
+<span class="material-symbols-outlined text-xl">add_shopping_cart</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Row 3 -->
+<!-- Item 11 -->
+<div class="group bg-surface-container-lowest rounded-xl overflow-hidden transition-all duration-300 hover:-translate-y-1">
+<div class="aspect-square bg-surface-container-low overflow-hidden">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="Plastic food storage containers" src="https://lh3.googleusercontent.com/aida-public/AB6AXuABtST_NqOREAsXLFOufOo9KRVV99nr5t43K4yDeogTyb7gAePdW1Fl-dPyu9VVeKQtKujZxzaabGVjoXwGZ9EUlNzhN8GN5_43SmoR8zx4Qx67_GrgrDGPJpVNYbtFw9lRCLTJK_d9cQeRHu2l5iO6XPuVM3HawcMpoKYsK0diHCng5DuXY4naUmntlRzp2sZCn8aBztyeQ-oI1zcVzjN7Y-VUsJ_bAUqSv-VQbavOVIY6tXSpPzToUXXLGdACxIpXq4eM_nQxzw"/>
+</div>
+<div class="p-5">
+<h3 class="font-headline text-lg font-bold text-primary tracking-tight">Yemek Kabı 3 Bölmeli</h3>
+<p class="text-on-surface-variant text-xs mt-1">Mikrodalga uyumlu PP gövde</p>
+<div class="flex items-center justify-between mt-6">
+<div class="flex items-center bg-surface-container rounded-lg px-2">
+<button class="w-8 h-8 flex items-center justify-center text-primary font-bold">-</button>
+<input class="w-10 bg-transparent border-none text-center text-sm font-bold focus:ring-0" type="text" value="1"/>
+<button class="w-8 h-8 flex items-center justify-center text-primary font-bold">+</button>
+</div>
+<button class="bg-primary text-white p-2.5 rounded-lg shadow-lg shadow-primary/10 active:scale-95 transition-all">
+<span class="material-symbols-outlined text-xl">add_shopping_cart</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Item 12 -->
+<div class="group bg-surface-container-lowest rounded-xl overflow-hidden transition-all duration-300 hover:-translate-y-1">
+<div class="aspect-square bg-surface-container-low overflow-hidden">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="Black straws" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCwuXfgTswbBiwujXc5e5J0YOZX9x3_ZvXNG9nYXM3BZJ81X6L08iDdhnbVeVzk522CaLk2QqSwHcSCLXrP3w3vY1MxESb_pB2-GGOXslMREUnfarvu5ht5EI-9VKBT_O2LKtKA1fpiSpbIgO5y9WZeo-T2mWQa6__4dXhOG4-y-hgsVppzUJmqhItN12vGp4eStf-RFXlsEZg6LoGsauQ_2ngYzZeh7RrVy8pp4vRl5z6hmubmwZ6SPRit36uANcbs9xp4z9TFLg"/>
+</div>
+<div class="p-5">
+<h3 class="font-headline text-lg font-bold text-primary tracking-tight">Pipet (Siyah)</h3>
+<p class="text-on-surface-variant text-xs mt-1">Esnek olmayan profesyonel tip</p>
+<div class="flex items-center justify-between mt-6">
+<div class="flex items-center bg-surface-container rounded-lg px-2">
+<button class="w-8 h-8 flex items-center justify-center text-primary font-bold">-</button>
+<input class="w-10 bg-transparent border-none text-center text-sm font-bold focus:ring-0" type="text" value="1"/>
+<button class="w-8 h-8 flex items-center justify-center text-primary font-bold">+</button>
+</div>
+<button class="bg-primary text-white p-2.5 rounded-lg shadow-lg shadow-primary/10 active:scale-95 transition-all">
+<span class="material-symbols-outlined text-xl">add_shopping_cart</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Item 13 -->
+<div class="group bg-surface-container-lowest rounded-xl overflow-hidden transition-all duration-300 hover:-translate-y-1">
+<div class="aspect-square bg-surface-container-low overflow-hidden">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="Kraft noodle boxes" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA7AQ_xrRljCS78FfEWJ-Feu6yv-Ikz2xJyiajRzKotuUvnp2PE0PKuu2LhiiWYIxDzapoHjfF9uQeF2yiC7r5yzNF9ZFiy6MYhWqs9BP3X0080RPQaFDM1EPLTrAVJrrRUik5J0V1XGkyNW4maDDKdkyhirYkI94v0jCNwX9cZ3N4lubc1KKBciN20J1_mIgrfWQL99fFeb-dYZUX9ae9Lo36pyYgyaRrBK-9JeEspt-jcjJ6Frbug0AOT9OdEk0EAx7I_FODvkA"/>
+</div>
+<div class="p-5">
+<h3 class="font-headline text-lg font-bold text-primary tracking-tight">Noodle Kutusu</h3>
+<p class="text-on-surface-variant text-xs mt-1">Katlanabilir pratik tasarım</p>
+<div class="flex items-center justify-between mt-6">
+<div class="flex items-center bg-surface-container rounded-lg px-2">
+<button class="w-8 h-8 flex items-center justify-center text-primary font-bold">-</button>
+<input class="w-10 bg-transparent border-none text-center text-sm font-bold focus:ring-0" type="text" value="1"/>
+<button class="w-8 h-8 flex items-center justify-center text-primary font-bold">+</button>
+</div>
+<button class="bg-primary text-white p-2.5 rounded-lg shadow-lg shadow-primary/10 active:scale-95 transition-all">
+<span class="material-symbols-outlined text-xl">add_shopping_cart</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Item 14 -->
+<div class="group bg-surface-container-lowest rounded-xl overflow-hidden transition-all duration-300 hover:-translate-y-1">
+<div class="aspect-square bg-surface-container-low overflow-hidden">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="Wooden knives set" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAOupJLfXQNwuBcVVDqi7h4uTQ2CMaKwip7o0WDXNsQ6ypUSy36vQlAn_FZkM06QqmTQVarAQ6WhjQTvUskKQ9yJQU5rpcz1YKPmIz-9e8lF0b4istDaefcLNOviIHueog03g1f0dVfcUsdSObICvIIuERKHFgGTTUCtw5EMe8HvyqeX_Mw1e1daaG49BMQiwBpkndg7liZ5A11NCYpJY14kNJ3tYegzpth_SR1c3jbpfGuzSHabP9yD1_iFK5qmZz7Y_noWCjQNg"/>
+</div>
+<div class="p-5">
+<h3 class="font-headline text-lg font-bold text-primary tracking-tight">Tahta Bıçak Seti</h3>
+<p class="text-on-surface-variant text-xs mt-1">Isıya dayanıklı, kimyasal içermez</p>
+<div class="flex items-center justify-between mt-6">
+<div class="flex items-center bg-surface-container rounded-lg px-2">
+<button class="w-8 h-8 flex items-center justify-center text-primary font-bold">-</button>
+<input class="w-10 bg-transparent border-none text-center text-sm font-bold focus:ring-0" type="text" value="1"/>
+<button class="w-8 h-8 flex items-center justify-center text-primary font-bold">+</button>
+</div>
+<button class="bg-primary text-white p-2.5 rounded-lg shadow-lg shadow-primary/10 active:scale-95 transition-all">
+<span class="material-symbols-outlined text-xl">add_shopping_cart</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Item 15 -->
+<div class="group bg-surface-container-lowest rounded-xl overflow-hidden transition-all duration-300 hover:-translate-y-1">
+<div class="aspect-square bg-surface-container-low overflow-hidden">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="Biodegradable meal prep boxes" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD9esy1GLVze7bHZom20TX4T9_NbI51SEnvlQraYfHd858mD0qk7VoMYStsEmafj5X5qyAhrprFzAS4VhzYoXH2ZlwvCnX3kjhDYUl7IEPTL0rIoUpy38ICetIGp2quRWif8OjwQORdNsY8wvZxCgfI7giCP0ZBrjuq0f97mAlgC_IbuOZs39p8vHKQezHFNeRcfkWbKlB7tRqV3Uz0v6kmf2VRSE_CAuIJ4jpmHgE5qXpZ_bIa2JNC3zuSUdKdVPSQbrzS2bjZkA"/>
+</div>
+<div class="p-5">
+<h3 class="font-headline text-lg font-bold text-primary tracking-tight">Sarf Malzeme Paketi</h3>
+<p class="text-on-surface-variant text-xs mt-1">Karışık ambalaj yardımcı ürünleri</p>
+<div class="flex items-center justify-between mt-6">
+<div class="flex items-center bg-surface-container rounded-lg px-2">
+<button class="w-8 h-8 flex items-center justify-center text-primary font-bold">-</button>
+<input class="w-10 bg-transparent border-none text-center text-sm font-bold focus:ring-0" type="text" value="1"/>
+<button class="w-8 h-8 flex items-center justify-center text-primary font-bold">+</button>
+</div>
+<button class="bg-primary text-white p-2.5 rounded-lg shadow-lg shadow-primary/10 active:scale-95 transition-all">
+<span class="material-symbols-outlined text-xl">add_shopping_cart</span>
+</button>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Order Summary Section (with distinct green border) -->
+<section class="max-w-[1920px] mx-auto px-12 py-12">
+<div class="bg-surface-container-low rounded-[2rem] p-8 border-2 border-primary">
+<h2 class="font-headline text-2xl font-bold text-primary mb-8 tracking-tight">Sipariş Özeti</h2>
+<div class="overflow-hidden bg-surface-container-lowest rounded-2xl">
+<table class="w-full text-left">
+<thead class="bg-surface-variant/30 text-on-surface-variant text-xs uppercase tracking-widest font-bold">
+<tr>
+<th class="px-6 py-4">Ürün Adı</th>
+<th class="px-6 py-4">Kategori</th>
+<th class="px-6 py-4">Adet</th>
+<th class="px-6 py-4">Birim Fiyat</th>
+<th class="px-6 py-4 text-right">Toplam</th>
+</tr>
+</thead>
+<tbody class="divide-y divide-surface-container text-sm">
+<tr>
+<td class="px-6 py-4 font-semibold">Karton Bardak 8oz</td>
+<td class="px-6 py-4">Bardaklar</td>
+<td class="px-6 py-4">2 Koli</td>
+<td class="px-6 py-4">450.00 TL</td>
+<td class="px-6 py-4 text-right font-bold">900.00 TL</td>
+</tr>
+<tr>
+<td class="px-6 py-4 font-semibold">Salata Kabı 1000ml</td>
+<td class="px-6 py-4">Gıda Kapları</td>
+<td class="px-6 py-4">1 Koli</td>
+<td class="px-6 py-4">680.00 TL</td>
+<td class="px-6 py-4 text-right font-bold">680.00 TL</td>
+</tr>
+</tbody>
+<tfoot class="bg-primary text-white">
+<tr>
+<td class="px-6 py-4 font-bold text-right uppercase tracking-wider" colspan="4">Genel Toplam</td>
+<td class="px-6 py-4 text-right font-bold text-xl">1,580.00 TL</td>
+</tr>
+</tfoot>
+</table>
+</div>
+<!-- Communication Form -->
+<div class="mt-12 grid grid-cols-1 md:grid-cols-2 gap-12">
+<div>
+<h3 class="font-headline text-xl font-bold text-primary mb-4">Sipariş Notları &amp; Detaylar</h3>
+<p class="text-on-surface-variant text-sm mb-6">Siparişinizle ilgili özel taleplerinizi veya teslimat notlarınızı buraya ekleyebilirsiniz.</p>
+<textarea class="w-full bg-surface-container-lowest border-none rounded-xl focus:ring-2 focus:ring-primary/20 p-4 text-sm" placeholder="Notunuzu yazın..." rows="4"></textarea>
+</div>
+<div class="bg-white p-8 rounded-2xl shadow-sm">
+<h3 class="font-headline text-xl font-bold text-primary mb-6">İletişim Bilgileri</h3>
+<div class="space-y-4">
+<div class="grid grid-cols-2 gap-4">
+<input class="bg-surface-container-low border-none rounded-lg p-3 text-sm focus:ring-2 focus:ring-primary/20" placeholder="Ad Soyad" type="text"/>
+<input class="bg-surface-container-low border-none rounded-lg p-3 text-sm focus:ring-2 focus:ring-primary/20" placeholder="Telefon" type="text"/>
+</div>
+<input class="w-full bg-surface-container-low border-none rounded-lg p-3 text-sm focus:ring-2 focus:ring-primary/20" placeholder="E-posta Adresi" type="email"/>
+<input class="w-full bg-surface-container-low border-none rounded-lg p-3 text-sm focus:ring-2 focus:ring-primary/20" placeholder="Firma Adı (İsteğe Bağlı)" type="text"/>
+<button class="w-full py-4 bg-primary text-white rounded-xl font-bold uppercase tracking-widest text-sm shadow-xl shadow-primary/20 hover:bg-primary-container transition-all">Siparişi Onayla</button>
+</div>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="w-full rounded-t-[2rem] mt-20 bg-[#eeeee9] text-[#0c2a16]">
+<div class="flex flex-col md:flex-row justify-between items-center px-12 py-10 w-full font-['Be_Vietnam_Pro'] text-xs uppercase tracking-widest">
+<span class="mb-4 md:mb-0">© 2024 THE CULINARY CURATOR. PROFESSIONAL HYGIENE &amp; PACKAGING SOLUTIONS.</span>
+<div class="flex gap-8">
+<a class="text-[#434842] hover:opacity-70 transition-opacity" href="#">Privacy Policy</a>
+<a class="text-[#434842] hover:opacity-70 transition-opacity" href="#">Terms of Service</a>
+<a class="text-[#434842] hover:opacity-70 transition-opacity font-bold" href="#">Bulk Orders</a>
+<a class="text-[#434842] hover:opacity-70 transition-opacity" href="#">Contact Us</a>
+</div>
+</div>
+</footer>
+</body></html>
